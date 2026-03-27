@@ -1,0 +1,181 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  background: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 40px 20px;
+}
+
+.card {
+  width: 320px;
+  border-radius: 28px;
+  padding: 32px 28px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.card-sunny {
+  background: linear-gradient(145deg, #f7971e, #ffd200);
+}
+
+.card-cloudy {
+  background: linear-gradient(145deg, #4b6cb7, #182848);
+}
+
+.card-rainy {
+  background: linear-gradient(145deg, #373b44, #4286f4);
+}
+
+.card-night {
+  background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+}
+
+.blob-deco {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  top: -40px;
+  right: -40px;
+  width: 200px;
+  height: 200px;
+}
+
+.blob-deco2 {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  bottom: -60px;
+  left: -30px;
+  width: 240px;
+  height: 240px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.location {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.date {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+.weather-icon {
+  font-size: 52px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.2));
+}
+
+.temp {
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: -4px;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.temp sup {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.condition {
+  font-size: 16px;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-top: 4px;
+  position: relative;
+  z-index: 1;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 20px 0;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.stat-val {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.stat-label {
+  font-size: 11px;
+  opacity: 0.7;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.fc-day {
+  text-align: center;
+}
+
+.fc-label {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.fc-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.fc-temp {
+  font-size: 14px;
+  font-weight: 800;
+}
